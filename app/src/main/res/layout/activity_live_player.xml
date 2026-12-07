@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- The ExoPlayer View (Forced to Fill Screen) -->
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/playerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:use_controller="false"
+        app:resize_mode="fill" />
+
+    <!-- Catches taps and vertical swipes -->
+    <View
+        android:id="@+id/touchLayer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- EVERYTHING below shows and hides together -->
+    <FrameLayout
+        android:id="@+id/controlsLayer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+        <!-- Soft dark fade behind the top buttons so they stay readable on any video -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:layout_gravity="top"
+            android:background="@drawable/bg_player_scrim_top" />
+
+        <!-- Top-left: back button + LIVE badge -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:layout_margin="16dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/backBtn"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_player_btn"
+                android:contentDescription="Back"
+                android:padding="11dp"
+                android:src="@drawable/ic_pl_back" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:background="@drawable/bg_live_pill"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp">
+
+                <View
+                    android:id="@+id/liveDot"
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:background="@drawable/bg_live_dot" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="7dp"
+                    android:letterSpacing="0.12"
+                    android:text="LIVE"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Lock Button (top centre) -->
+        <ImageView
+            android:id="@+id/lockBtn"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_player_btn"
+            android:contentDescription="Lock screen"
+            android:padding="11dp"
+            android:src="@drawable/ic_pl_unlock" />
+
+        <!-- Play / Pause Button -->
+        <ImageView
+            android:id="@+id/playPauseBtn"
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_player_play"
+            android:contentDescription="Play or pause"
+            android:padding="22dp"
+            android:src="@drawable/ic_pl_pause" />
+
+        <!-- Brightness (left) -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start|center_vertical"
+            android:layout_marginStart="28dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:contentDescription="Brightness"
+                android:src="@drawable/ic_np_sun"
+                app:tint="#E5B03C" />
+
+            <com.zexi.tv.LevelBar
+                android:id="@+id/brightnessBar"
+                android:layout_width="6dp"
+                android:layout_height="170dp"
+                android:layout_marginTop="14dp" />
+        </LinearLayout>
+
+        <!-- Volume (right) -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="28dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:contentDescription="Volume"
+                android:src="@drawable/ic_np_volume"
+                app:tint="#E5B03C" />
+
+            <com.zexi.tv.LevelBar
+                android:id="@+id/volumeBar"
+                android:layout_width="6dp"
+                android:layout_height="170dp"
+                android:layout_marginTop="14dp" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Screen-lock shield: swallows every touch while locked -->
+    <FrameLayout
+        android:id="@+id/lockShield"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/unlockBtn"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_player_btn"
+            android:contentDescription="Unlock screen"
+            android:padding="11dp"
+            android:src="@drawable/ic_pl_lock"
+            android:visibility="gone" />
+    </FrameLayout>
+
+</FrameLayout>

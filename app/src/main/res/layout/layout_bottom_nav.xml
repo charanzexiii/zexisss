@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:background="@drawable/bg_bottom_nav"
+    android:orientation="horizontal"
+    android:weightSum="5">
+
+    <!-- Home -->
+    <LinearLayout
+        android:id="@+id/navHome"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center"
+        android:orientation="vertical">
+        <ImageView
+            android:id="@+id/navHomeIcon"
+            android:layout_width="52dp"
+            android:layout_height="30dp"
+            android:contentDescription="Home"
+            android:padding="4dp"
+            android:src="@drawable/ic_nav_home"
+            app:tint="#8A8F98" />
+        <TextView
+            android:id="@+id/navHomeLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:text="Home"
+            android:textColor="#8A8F98"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Search -->
+    <LinearLayout
+        android:id="@+id/navSearch"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center"
+        android:orientation="vertical">
+        <ImageView
+            android:id="@+id/navSearchIcon"
+            android:layout_width="52dp"
+            android:layout_height="30dp"
+            android:contentDescription="Search"
+            android:padding="4dp"
+            android:src="@drawable/ic_nav_search"
+            app:tint="#8A8F98" />
+        <TextView
+            android:id="@+id/navSearchLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:text="Search"
+            android:textColor="#8A8F98"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Live TV -->
+    <LinearLayout
+        android:id="@+id/navLiveTv"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center"
+        android:orientation="vertical">
+        <ImageView
+            android:id="@+id/navLiveTvIcon"
+            android:layout_width="52dp"
+            android:layout_height="30dp"
+            android:contentDescription="Live TV"
+            android:padding="4dp"
+            android:src="@drawable/ic_nav_tv"
+            app:tint="#8A8F98" />
+        <TextView
+            android:id="@+id/navLiveTvLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:text="Live TV"
+            android:textColor="#8A8F98"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- My List -->
+    <LinearLayout
+        android:id="@+id/navMyList"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center"
+        android:orientation="vertical">
+        <ImageView
+            android:id="@+id/navMyListIcon"
+            android:layout_width="52dp"
+            android:layout_height="30dp"
+            android:contentDescription="My List"
+            android:padding="4dp"
+            android:src="@drawable/ic_nav_list"
+            app:tint="#8A8F98" />
+        <TextView
+            android:id="@+id/navMyListLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:text="My List"
+            android:textColor="#8A8F98"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Profile -->
+    <LinearLayout
+        android:id="@+id/navProfile"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center"
+        android:orientation="vertical">
+        <ImageView
+            android:id="@+id/navProfileIcon"
+            android:layout_width="52dp"
+            android:layout_height="30dp"
+            android:contentDescription="Profile"
+            android:padding="4dp"
+            android:src="@drawable/ic_nav_profile"
+            app:tint="#8A8F98" />
+        <TextView
+            android:id="@+id/navProfileLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:text="Profile"
+            android:textColor="#8A8F98"
+            android:textSize="11sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "612144161934",
+    "project_id": "movieapp-80249",
+    "storage_bucket": "movieapp-80249.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612144161934:android:8eaf286fd60e2519ab55df",
+        "android_client_info": {
+          "package_name": "com.example.movieapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcujzkPSwCRJcp5BFrvcxrkdV6yPTGHwc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612144161934:android:865ed4c35748c6aaab55df",
+        "android_client_info": {
+          "package_name": "com.zexi.tv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcujzkPSwCRJcp5BFrvcxrkdV6yPTGHwc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
